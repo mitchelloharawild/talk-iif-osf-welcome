@@ -592,8 +592,15 @@ Discussant
 ::: {.callout appearance="default"}
 ## Open Source Forecasting in Python: A Survey of Tools, Trends, and Trade-offs
 
-As time series forecasting becomes increasingly central to data-driven decision-making across industries, the Python ecosystem has seen rapid growth in tools tailored to this task. This talk presents a comprehensive review of the current landscape of open-source forecasting packages in Python, covering frameworks, toolboxes, and few-model-packages.
+As time series forecasting becomes increasingly central to data-driven decision-making across industries, the Python ecosystem has seen rapid growth in tools tailored to this task. 
 
+This talk presents a comprehensive review of the current landscape of open-source forecasting packages in Python, covering frameworks, toolboxes, and few-model-packages.
+
+We will explore not just the technical capabilities - such as model variety, composability, unified interfaces, performance, scalability, and ease of use - but also the governance and openness of these tools.
+
+Attendees will gain insight into how openly governed community projects compare with corporate-backed initiatives, and how the availability (or restriction) of pretrained models, APIs, and infrastructure influences adoption and innovation. The talk also critically examines the trend of gated forecasting models, where core capabilities are locked behind APIs or proprietary layers, which is seeing an especial proliferation around so-called "foundation models", versus fully open-source implementations of the same technologies.
+
+By the end of the session, participants will leave with a nuanced understanding of the strengths, trade-offs, and pitfalls in the current Python forecasting ecosystem, and practical guidance for selecting tools aligned with their organizational values and technical requirements.
 :::
 :::
 
@@ -641,11 +648,586 @@ Discussant
 
 ### See you tomorrow!
 
+::: callout-important
+## Campus entry requirements
+
 Don't forget to bring your passport (or Chinese ID card) for entry!
+:::
 :::
 :::
 
 ![](backgrounds/sander-weeteling-KABfjuSOx74-unsplash.jpg){.image-left}
+
+
+## {background-iframe="anim/particles.html"}
+
+::: {.columns .talk}
+::: {.column width="60%"}
+
+::: {.callout appearance="default"}
+## Forecasting 2.0: A Framework for Near-Optimal Time Series Forecasting and Inference via Pre-Trained Models
+
+We introduce a new framework for time series modeling that approximates optimal performance in both forecasting and inference. Implementations are available in both R and Python. We will present the underlying statistical and software design principles—what we call a grammar for optimal time series model design.
+Traditional models such as ARIMA and Exponential Smoothing rely on estimation techniques like Maximum Likelihood, which do not directly optimize for forecast error or bias. This disconnect is even more pronounced in tasks such as model selection and model combination, where optimality is rarely addressed.
+
+Our framework leverages neural networks trained on simulations of time series models to act as near-optimal estimators and forecasters tailored to specific optimality criteria. A suite of pre-trained networks is provided as drop-in replacements for classical estimators commonly found in statistical software. These networks, even when approximating simple statistical models, achieve state-of-the-art performance on major time series benchmark datasets—outperforming both traditional estimators and more complex neural architectures, including foundation models.
+
+The framework is highly extensible, making it easy to adapt to non-Gaussian distributions, complex nonlinear dynamics, censoring, time-varying parameters, and other scenarios that are easy to simulate but intractable analytically. Importantly, the entire framework is fully open: all model weights, architectures, training data, and pipelines are open-sourced and designed to be trainable on consumer-grade hardware.
+
+:::
+:::
+
+::: {.column width="40%"}
+
+::: speakers
+::: {.person-card}
+
+![](https://avatars.githubusercontent.com/u/36616292?v=4)
+
+**Pablo Montero-Manso**
+
+Presenter
+
+:::
+
+::: {.person-card}
+
+![](resources/kandrika.jpeg)
+
+**Kandrika Pritularga**
+
+Discussant
+
+:::
+:::
+
+:::
+:::
+
+
+## {background-iframe="anim/particles.html"}
+
+::: {.columns .talk}
+::: {.column width="60%"}
+
+::: {.callout appearance="default"}
+## The aeon toolkit for time series machine learning
+
+aeon is an open source python toolkit supported by funding agencies in the UK (EPSRC) and Frandce (INRIA). We have a strong group of research-focused core developers comprising seven different nationalities, alongside a broad and expanding user base. aeon includes modules for numerous time series machine learning tasks: classification, clustering, regression, anomaly detection, segmentation, and similarity search, in addition to a range of supporting modules including benchmarking, networking, and transformations. We have recently replaced our legacy forecasting module—which relied on wrappers around other packages—with a completely different new module. Our goal is to maintain a clear structure emphasising custom implementations of the latest machine learning forecasting methods. Our forecasting development team currently includes three academic core developers, a PhD student who joined in 2024, and two Google Summer of Code interns. However, our expertise primarily lies in computer science and machine learning rather than forecasting specifically, and we have not previously published in the forecasting field. This talk will provide a brief overview of aeon and outline our roadmap for the forecasting module. We greatly welcome feedback and suggestions regarding future directions for forecasting in aeon.
+
+:::
+:::
+
+::: {.column width="40%"}
+
+::: speakers
+::: {.person-card}
+
+![](https://avatars.githubusercontent.com/u/9594042?v=4)
+
+**Anthony Bagnall**
+
+Presenter
+
+:::
+
+::: {.person-card}
+
+![](https://avatars.githubusercontent.com/u/16127127?v=4)
+
+**Mitchell O’Hara-Wild**
+
+Discussant
+
+:::
+:::
+
+:::
+:::
+
+## {}
+
+::: columns
+::: {.column width="40%"}
+:::
+::: {.column width="60%"}
+
+### Morning tea
+
+Food and drink (yes, and coffee ☕) is available in the hallway.
+
+Please no food or drinks near the seating.
+:::
+:::
+
+![](backgrounds/sander-weeteling-KABfjuSOx74-unsplash.jpg){.image-left}
+
+
+## {background-iframe="anim/particles.html"}
+
+::: {.columns .talk}
+::: {.column width="60%"}
+
+::: {.callout appearance="default"}
+## LLMs Meet Time Series Foundation Models: Are We Ready for Forecasting Agents?
+
+AI agents are transforming domains from code generation to autonomous research workflows, yet time series forecasting remains largely unexplored. In this talk, we unpack what AI agents are, how they function, and why they’ve become a central topic in multimodal AI.
+
+We’ll revisit core ideas in agent architectures, trace their emergence alongside foundation models, and explore why forecasting presents a distinctive and promising frontier for agent-based design. This conceptual talk is grounded in the open-source forecasting ecosystem and aims to spark a broader conversation: Are we ready for forecasting agents? And if not, what would it take to be?
+
+:::
+:::
+
+::: {.column width="40%"}
+
+::: speakers
+::: {.person-card}
+
+![](https://avatars.githubusercontent.com/u/10517170?v=4)
+
+**Azul Garza**
+
+Presenter
+
+:::
+
+::: {.person-card}
+
+![](https://avatars.githubusercontent.com/u/70523417?v=4)
+
+**Filotas Theodosiou**
+
+Discussant
+
+:::
+:::
+
+:::
+:::
+
+
+## {background-iframe="anim/particles.html"}
+
+::: {.columns .talk}
+::: {.column width="60%"}
+
+::: {.callout appearance="default"}
+## Deep Time Series Forecasting: Tools and Open Challenges
+
+Can neural networks outperform traditional statistical methods, or do they merely add complexity without consistent gains? In this talk, I will review the progress in deep time series models in the past few years and introduce TSLib and OpenLTM, which are widely used open-source libraries for deep learning researchers. Moreover, this talk will also cover some opening discussions for future research on deep learning-based time series forecasting.
+
+:::
+:::
+
+::: {.column width="40%"}
+
+::: speakers
+::: {.person-card}
+
+![](https://avatars.githubusercontent.com/u/24385030?v=4)
+
+**Haixu Wu**
+
+Presenter
+
+:::
+
+::: {.person-card}
+
+![](https://avatars.githubusercontent.com/u/43197536?v=4)
+
+**Arjun Ashok**
+
+Discussant
+
+:::
+:::
+
+:::
+:::
+
+
+## {}
+
+::: columns
+::: {.column width="40%"}
+:::
+::: {.column width="60%"}
+
+### Lunch
+
+Follow us for a buffet lunch at Beihang University!
+:::
+:::
+
+![](backgrounds/sander-weeteling-KABfjuSOx74-unsplash.jpg){.image-left}
+
+
+
+## {background-iframe="anim/particles.html"}
+
+
+::: {.columns .talk}
+::: {.column width="60%"}
+
+::: {.callout appearance="default"}
+## Hierarchical Forecast Reconciliation on Networks: A Network Flow Optimization Formulation
+
+The problem of hierarchical forecasting with reconciliation requires that we forecast values that are part of a hierarchy (e.g.~customer demand on a state, district or city level), and there is a relation between different forecast values (e.g.~all district forecasts should add up to the state forecast). State of the art forecasting provides no guarantee for these desired structural relationships. Reconciliation addresses this problem, which is crucial for organizations requiring coherent predictions across multiple aggregation levels. Current methods like minimum trace (MinT) are mostly limited to tree structures and are computationally expensive for large-scale problems. We introduce FlowRec, which reformulates hierarchical forecast reconciliation as a network flow optimization problem, enabling forecasting on generalized network structures and relationships beyond trees.
+
+
+:::
+:::
+
+::: {.column width="40%"}
+
+::: speakers
+::: {.person-card}
+
+![](https://avatars.githubusercontent.com/u/5873560?v=4)
+
+**Charupriya Sharma**
+
+Presenter
+
+:::
+
+::: {.person-card}
+
+![](https://avatars.githubusercontent.com/u/56480827?v=4)
+
+**Daniele Girolimetto**
+
+Discussant
+
+:::
+:::
+
+:::
+:::
+
+
+## {background-iframe="anim/particles.html"}
+
+
+::: {.columns .talk}
+::: {.column width="60%"}
+
+::: {.callout appearance="default"}
+## Context-Aided Forecasting: Progress So Far and Next Big Challenges
+
+Classical and modern forecasting models based on numerical data have seen widespread success in a range of applications. While historical numerical data and engineered covariates provide a start, they fail to convey the complete context for reliable and accurate predictions. Human forecasters frequently rely on additional information, such as background knowledge and constraints, which can flexibly be communicated through natural language. My talk will be on this setting of “context-aided forecasting”, where the goal is to produce statistical forecasts by incorporating all relevant context in natural language. I will first discuss our efforts on building CiK (short for “Context is Key"), a forecasting benchmark that pairs numerical data with diverse types of carefully crafted textual context, with a strict requirement for models to integrate both modalities to produce accurate forecasts. I will discuss the Region-of-Interest CRPS, a proper scoring rule we propose, which prioritizes context-sensitive windows and accounts for constraint satisfaction. We evaluate a range of approaches on CiK, including statistical models, time series foundation models, and LLM-based forecasters, and propose a simple yet effective LLM prompting method that outperforms all other tested methods on our benchmark. Our experiments demonstrate surprising performance when using LLM-based forecasting models and also reveal some of their critical shortcomings, especially with respect to efficiency. I will also present new results on the benchmark, including simple methods that improve the zero-shot performance of LLMs through forecast-bootstrapping and in-context learning. Next, I will discuss other efforts from the community on benchmarks and methods for context-aided forecasting, and expand on our ongoing work on hybrid methods combining time series foundation models and LLMs for accurate and efficient context-aided forecasting. Finally, I will discuss the next big challenges in this space, centering around building interactive, agentic systems for forecasting and analysis and their potential in democratizing powerful forecasting tools, making them significantly more accurate and accessible.
+
+:::
+:::
+
+::: {.column width="40%"}
+
+::: speakers
+::: {.person-card}
+
+![](https://avatars.githubusercontent.com/u/43197536?v=4)
+
+**Arjun Ashok**
+
+Presenter
+
+:::
+
+::: {.person-card}
+
+![](https://avatars.githubusercontent.com/u/13439059?v=4)
+
+**Joaquin Amat Rodrigo**
+
+Discussant
+
+:::
+:::
+
+:::
+:::
+
+
+## {}
+
+::: columns
+::: {.column width="40%"}
+:::
+::: {.column width="60%"}
+
+### Afternoon tea
+
+Food and drinks are available in the hallway.
+
+Please no food or drinks near the seating.
+:::
+:::
+
+![](backgrounds/sander-weeteling-KABfjuSOx74-unsplash.jpg){.image-left}
+
+
+## {background-iframe="anim/particles.html"}
+
+::: {.columns .talk}
+::: {.column width="60%"}
+
+::: {.callout appearance="default"}
+## Durbyn.jl: A Julia Framework for Time Series Forecasting
+
+Durbyn.jl is a lightweight, modular, and fully Julia-native framework for time series forecasting. Designed
+with researchers, educators, and practitioners in mind, Durbyn.jl combines clarity with computational power,
+offering a rich suite of classical models and statistical tools within a clean, extensible architecture.
+
+:::
+:::
+
+::: {.column width="40%"}
+
+::: speakers
+::: {.person-card}
+
+![](https://avatars.githubusercontent.com/u/44698891?v=4)
+
+**Resul Akay**
+
+Presenter
+
+:::
+
+::: {.person-card}
+
+![](https://avatars.githubusercontent.com/u/32216334?v=4)
+
+**Yangzhuoran Yang**
+
+Discussant
+
+:::
+:::
+
+:::
+:::
+
+## {background-iframe="anim/particles.html"}
+
+
+::: {.columns .talk}
+::: {.column width="60%"}
+
+::: {.callout appearance="default"}
+## A Look Under the Hood of StatsForecast
+
+StatsForecast is an open-source Python library that provides a wide range of statistical and econometric forecasting models. It is one of the most widely used forecasting libraries in the field, with over 20 million downloads and more than 4,000 GitHub stars.
+
+In this workshop, we’ll take a look under the hood of StatsForecast. We’ll explain its architecture and what makes it so fast and scalable. We will also examine the implementations of the main model families: ARIMA, ETS, Theta, MSTL, baseline models, and models for sparse and intermittent series.
+
+StatsForecast was recently featured in the Python edition of Forecasting: Principles and Practice, a key reference in the field. This open-source book is available at https://otexts.com/fpppy/ and represents an important part of StatsForecast’s history, as the library began as a Python implementation of many models from the forecast R package.
+
+:::
+:::
+
+::: {.column width="40%"}
+
+::: speakers
+::: {.person-card}
+
+![](https://avatars.githubusercontent.com/u/47995617?v=4)
+
+**Mariana Menchero García**
+
+Presenter
+
+:::
+
+::: {.person-card}
+
+![](https://avatars.githubusercontent.com/u/44698891?v=4)
+
+**Resul Akay**
+
+Discussant
+
+:::
+:::
+
+:::
+:::
+
+
+
+## {}
+
+::: columns
+::: {.column width="40%"}
+:::
+::: {.column width="60%"}
+
+### That's all for now!
+
+::: callout-tip
+
+## Workshop topics
+
+- **Forecasting frameworks**
+  
+  forecast, fable, sktime, aeon, Durbyn.jl
+  
+- **Forecast reconciliation**
+
+  FoReco, bayesRecon, FlowRec
+  
+- **Implementing models**
+  
+  smooth, bsvars, StatsForecast
+
+- **Machine learning**
+  
+  Neural networks, TSLib & OpenLTM, multimodel and contextual forecasting
+:::
+
+:::
+:::
+
+![](backgrounds/sander-weeteling-KABfjuSOx74-unsplash.jpg){.image-left}
+
+
+## {}
+
+::: columns
+::: {.column width="40%"}
+:::
+::: {.column width="60%"}
+
+### That's all for now!
+
+::: callout-note
+## Workshop goals
+
+::: incremental
+* Foster collaboration
+* Improve communication
+* Discuss advancements
+* Establish best practices
+* Support future developers
+:::
+:::
+
+:::
+:::
+
+![](backgrounds/sander-weeteling-KABfjuSOx74-unsplash.jpg){.image-left}
+
+
+## {}
+
+::: columns
+::: {.column width="40%"}
+:::
+::: {.column width="60%"}
+
+### That's all for now!
+
+::: callout-tip
+## What's next?
+
+::: incremental
+* Further collaboration and communication!
+  
+  Dinner? Drinks?
+* ISF 2025
+* Workshop survey
+* Recordings published
+* Special IJF issue on forecasting software
+:::
+:::
+
+
+:::
+:::
+
+![](backgrounds/sander-weeteling-KABfjuSOx74-unsplash.jpg){.image-left}
+
+
+## {background-iframe="https://event.nectric.com.au/iif-osf/about/sponsors/"}
+
+## Organising Committee
+
+::: persons
+::: {.person-card}
+
+![](https://avatars.githubusercontent.com/u/16127127?v=4)
+
+### Mitchell O'Hara-Wild
+
+General chair
+
+:::
+
+::: person-card
+
+![](https://avatars.githubusercontent.com/u/7396330?v=4)
+
+### Ivan Svetunkov
+
+Programme chair
+
+:::
+
+::: person-card
+
+![](https://avatars.githubusercontent.com/u/25769816?v=4)
+
+### Bahman Rostami-Tabar
+
+Event coordinator 
+
+:::
+
+::: person-card
+
+![](https://avatars.githubusercontent.com/u/37219858?v=4)
+
+### Xiaoqian Wang
+
+Local logistics
+
+:::
+
+::: person-card
+
+![](https://avatars.githubusercontent.com/u/10517170?v=4)
+
+### Azul Garza
+
+Invitations \& general Support
+
+:::
+
+
+::: person-card
+
+![](https://avatars.githubusercontent.com/u/44698891?v=4)
+
+### Resul Akay
+
+Invitations \& general Support
+
+:::
+
+
+::: person-card
+
+![](https://avatars.githubusercontent.com/u/16096072?v=4)
+
+### Shanika Wickramasuriya
+
+Invitations \& general Support
+
+:::
+
+:::
+
 
 
 ## Unsplash credits

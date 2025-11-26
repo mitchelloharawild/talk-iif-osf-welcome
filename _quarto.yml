@@ -1,0 +1,12 @@
+project:
+  type: website
+  resources:
+    - "anim"
+
+website:
+  title: "IIF OSF"
+  description: "A special IIF workshop (conference) on open source forecasting software"
+
+
+editor: visual
+
