@@ -15,6 +15,15 @@ filters:
 callout-appearance: simple
 editor_options: 
   chunk_output_type: console
+pagetitle: "IIF Workshop on Open Source Forecasting"
+date: 2025-06-26
+author: "Mitchell O'Hara-Wild"
+citation:
+  event-title: "IIF Workshop on Open Source Forecasting"
+  genre: "Welcome"
+slides-hub:
+  slug: osf2025-event
+  listed: false
 ---
 
 ```{r}
