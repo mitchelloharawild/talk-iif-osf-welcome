@@ -74,7 +74,7 @@ Organised by:
 
 ![](resources/forum.svg){.icon} [event.nectric.com.au/iif-osf/](https://event.nectric.com.au/iif-osf/)
 
-![](resources/projector-screen-outline.svg){.icon} [slides.mitchelloharawild.com/iif-osf](https://slides.mitchelloharawild.com/iif-osf)
+![](resources/projector-screen-outline.svg){.icon} [slides.mitchelloharawild.com/osf2025-event/](https://slides.mitchelloharawild.com/osf2025-event/)
 
 ![](resources/github.svg){.icon} [mitchelloharawild/talk-iif-osf-welcome](https://github.com/mitchelloharawild/talk-iif-osf-welcome)
 
