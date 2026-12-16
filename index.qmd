@@ -21,7 +21,8 @@ author: "Mitchell O'Hara-Wild"
 citation:
   event-title: "IIF Workshop on Open Source Forecasting"
   genre: "Welcome"
-slides-hub:
+hub:
+  repo: mitchelloharawild/slides
   slug: osf2025-event
   listed: false
 ---
